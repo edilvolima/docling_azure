@@ -1,0 +1,6 @@
+azure-identity>=1.25.2
+azure-search-documents>=11.6.0
+azure-storage-blob>=12.28.0
+docling>=2.73.0
+python-dotenv>=1.2.1
+tiktoken>=0.12.0
